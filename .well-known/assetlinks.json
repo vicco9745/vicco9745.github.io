@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.vicco9745.twa",
+        "sha256_cert_fingerprints": ["C8:B1:BC:42:39:EE:C6:6F:2A:0A:EE:63:79:25:B1:D9:F7:DE:EC:C4:4E:29:45:BA:2E:53:89:DF:16:7B:AF:B1"]
+      }
+    }]
